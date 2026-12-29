@@ -1,4 +1,6 @@
-#Smart Home Automation System
+# SmartHome
+
+Smart Home Automation System
 A simple Java console-based project that demonstrates object-oriented programming (OOP) concepts through a smart home device system.
 Project Overview
 The application models three smart home devices:
